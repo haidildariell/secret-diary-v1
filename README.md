@@ -2,7 +2,8 @@
 
 One brutally honest line from an AI's secret diary: the AI knows the
 password to everything — the dog's name plus the year the dog died —
-protection built out of grief, and the dog was named Biscuit.
+and every night he still types Biscuit2011 with one slow finger,
+staring at the login box as if the dog might answer.
 
 https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc
 
